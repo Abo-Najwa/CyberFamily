@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CyberFamily - Professional PC & Mobile Device Services">
+    <title>CyberFamily | PC & Mobile Services</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;900&family=Rajdhani:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="cyber-grid"></div>
+    <div class="particles" id="particles"></div>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">Cyber<span class="accent">Family</span></span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#services" class="nav-link">PC Services</a></li>
+                <li><a href="#pc-cleaning" class="nav-link">PC Cleaning</a></li>
+                <li><a href="#mobile-services" class="nav-link">Mobile</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="cta-btn nav-cta">Get Started</button>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-badge"><span class="pulse"></span><span>Professional Tech Services</span></div>
+            <h1 class="hero-title">
+                <span class="title-line">We <span class="gradient-text">Solve</span>,</span>
+                <span class="title-line"><span class="gradient-text">Clean</span> & <span
+                        class="gradient-text">Fix</span></span>
+                <span class="title-line">Your Devices</span>
+            </h1>
+            <p class="hero-description">CyberFamily is your trusted partner for all PC and Mobile needs. From
+                troubleshooting to deep cleaning, file recovery, and advanced mobile services.</p>
+            <div class="hero-buttons">
+                <a href="#services" class="btn btn-primary"><span>Our Services</span></a>
+                <a href="#contact" class="btn btn-secondary"><span>Contact Us</span></a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat"><span class="stat-number" data-count="500">0</span><span class="stat-label">PCs
+                        Fixed</span></div>
+                <div class="stat"><span class="stat-number" data-count="350">0</span><span class="stat-label">Devices
+                        Cleaned</span></div>
+                <div class="stat"><span class="stat-number" data-count="800">0</span><span class="stat-label">Phones
+                        Serviced</span></div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="pc-showcase">
+                <div class="pc-glow"></div>
+                <div class="pc-frame">
+                    <div class="pc-screen">
+                        <div class="screen-content">
+                            <div class="code-line"></div>
+                            <div class="code-line short"></div>
+                            <div class="code-line medium"></div>
+                        </div>
+                    </div>
+                    <div class="pc-base"></div>
+                </div>
+                <div class="floating-icons">
+                    <div class="float-icon icon-1">🔧</div>
+                    <div class="float-icon icon-2">💻</div>
+                    <div class="float-icon icon-3">✨</div>
+                    <div class="float-icon icon-4">🛡️</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PC Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">What We Do</span>
+                <h2 class="section-title">PC <span class="gradient-text">Services</span></h2>
+                <p class="section-subtitle">Complete hardware and software solutions for your computer</p>
+            </div>
+            <div class="services-grid">
+                <!-- Hardware Diagnostics -->
+                <div class="service-card">
+                    <div class="service-icon">🔧</div>
+                    <h3 class="service-title">Hardware Diagnostics</h3>
+                    <p class="service-description">Complete hardware analysis and troubleshooting for all PC components.
+                    </p>
+                    <ul class="service-features">
+                        <li>Blue Screen (BSOD) Fix - Hardware & Software</li>
+                        <li>Hard Disk Health Check & Replacing</li>
+                        <li>Laptop Overheating Fix</li>
+                        <li>CPU Temperature Monitoring</li>
+                        <li>Fan Speed & Noise Diagnosis</li>
+                    </ul>
+                </div>
+
+                <!-- Software Services -->
+                <div class="service-card featured">
+                    <div class="featured-badge">Popular</div>
+                    <div class="service-icon">💾</div>
+                    <h3 class="service-title">Software Installation</h3>
+                    <p class="service-description">Professional software setup and management services.</p>
+                    <ul class="service-features">
+                        <li>Install Programs & Applications</li>
+                        <li>Uninstall Program & Cleanup</li>
+                        <li>Antivirus Installation & Configuration</li>
+                        <li>Startup Optimization</li>
+                        <li>Software Updates Management</li>
+                    </ul>
+                </div>
+
+                <!-- Network & Connectivity -->
+                <div class="service-card">
+                    <div class="service-icon">🌐</div>
+                    <h3 class="service-title">Network Troubleshooting</h3>
+                    <p class="service-description">Fix all network and connectivity issues.</p>
+                    <ul class="service-features">
+                        <li>WiFi Connection Issues</li>
+                        <li>Network Configuration</li>
+                        <li>DNS / Network Cache Flush</li>
+                        <li>Fix Slow Internet Due to System Issues</li>
+                        <li>Remove Background Network Hogs</li>
+                    </ul>
+                </div>
+
+                <!-- Data Recovery -->
+                <div class="service-card">
+                    <div class="service-icon">💿</div>
+                    <h3 class="service-title">Data Recovery</h3>
+                    <p class="service-description">Recover lost and corrupted data from any storage device.</p>
+                    <ul class="service-features">
+                        <li>Broken Data Recovery - HDD & SSD</li>
+                        <li>Corrupted System Files Fix (SFC/DISM)</li>
+                        <li>Deleted Files Recovery</li>
+                        <li>Partition Recovery</li>
+                        <li>External Drive Recovery</li>
+                    </ul>
+                </div>
+
+                <!-- BSOD & System Errors -->
+                <div class="service-card">
+                    <div class="service-icon">🛠️</div>
+                    <h3 class="service-title">BSOD & System Errors</h3>
+                    <p class="service-description">Expert diagnosis and fix for all Windows errors and crashes.</p>
+                    <ul class="service-features">
+                        <li>Black Screen After Update Fix</li>
+                        <li>BSOD Error Code Analysis (0x0000007E, 0x0000001A)</li>
+                        <li>kernel32.dll Issues Fix</li>
+                        <li>ntdll.dll Errors Fix</li>
+                        <li>DX11.DLL & games.dll Fix</li>
+                    </ul>
+                </div>
+
+                <!-- Registry & Cleanup -->
+                <div class="service-card">
+                    <div class="service-icon">⚙️</div>
+                    <h3 class="service-title">Registry Fix & Cleanup</h3>
+                    <p class="service-description">Deep system cleaning and registry optimization.</p>
+                    <ul class="service-features">
+                        <li>Registry Cleanup & Optimization</li>
+                        <li>Browser Cleanup & Adware Removal</li>
+                        <li>System File Integrity Check</li>
+                        <li>Fix System Lag After Updates</li>
+                        <li>Basic System Repair</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PC Cleaning Services Section -->
+    <section class="services pc-cleaning" id="pc-cleaning">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">🧹 Deep Maintenance</span>
+                <h2 class="section-title">PC Cleaning <span class="gradient-text">Services</span></h2>
+                <p class="section-subtitle">Complete system cleanup and performance optimization</p>
+            </div>
+            <div class="services-grid">
+                <!-- System Cleanup -->
+                <div class="service-card">
+                    <div class="service-icon">🖥️</div>
+                    <h3 class="service-title">System Cleanup</h3>
+                    <p class="service-description">Complete system file cleanup to restore disk space.</p>
+                    <ul class="service-features">
+                        <li>Junk Files Cleanup</li>
+                        <li>Temporary Files Removal</li>
+                        <li>Old Update Files Cleanup</li>
+                        <li>Cache Cleanup</li>
+                        <li>Recycle Bin Deep Cleanup</li>
+                        <li>Log Files Cleanup</li>
+                    </ul>
+                </div>
+
+                <!-- Performance Optimization -->
+                <div class="service-card featured">
+                    <div class="featured-badge">Essential</div>
+                    <div class="service-icon">🚀</div>
+                    <h3 class="service-title">Performance Optimization</h3>
+                    <p class="service-description">Boost your PC speed and responsiveness.</p>
+                    <ul class="service-features">
+                        <li>Startup Programs Optimization</li>
+                        <li>Background Services Cleanup</li>
+                        <li>CPU Usage Optimization</li>
+                        <li>RAM Usage Optimization</li>
+                        <li>Disk Optimization</li>
+                        <li>Disk Defragmentation (HDD only)</li>
+                    </ul>
+                </div>
+
+                <!-- Software Cleanup -->
+                <div class="service-card">
+                    <div class="service-icon">🧽</div>
+                    <h3 class="service-title">Software Cleanup</h3>
+                    <p class="service-description">Remove unnecessary software and browser bloat.</p>
+                    <ul class="service-features">
+                        <li>Unused Applications Removal</li>
+                        <li>Leftover Files Cleanup After Uninstall</li>
+                        <li>Browser Cleanup (Chrome/Edge/Firefox)</li>
+                        <li>Removing Unwanted Extensions/Add-ons</li>
+                        <li>Adware & Popup Removal</li>
+                    </ul>
+                </div>
+
+                <!-- Security Cleaning -->
+                <div class="service-card">
+                    <div class="service-icon">🔒</div>
+                    <h3 class="service-title">Security Cleaning</h3>
+                    <p class="service-description">Remove malware and security threats from your system.</p>
+                    <ul class="service-features">
+                        <li>Removing Spyware</li>
+                        <li>Removing Malware</li>
+                        <li>Removing PUPs (Potentially Unwanted Programs)</li>
+                        <li>Browser Hijacker Removal</li>
+                        <li>Firewall & Security Check</li>
+                    </ul>
+                </div>
+
+                <!-- Deep Maintenance -->
+                <div class="service-card">
+                    <div class="service-icon">⚙️</div>
+                    <h3 class="service-title">Deep Maintenance</h3>
+                    <p class="service-description">Registry and system deep repair services.</p>
+                    <ul class="service-features">
+                        <li>Registry Cleanup</li>
+                        <li>Registry Optimization</li>
+                        <li>System File Integrity Check</li>
+                        <li>Optimize Windows Services</li>
+                        <li>Basic System Repair & Cleanup</li>
+                    </ul>
+                </div>
+
+                <!-- Cooling & Health -->
+                <div class="service-card">
+                    <div class="service-icon">🌀</div>
+                    <h3 class="service-title">Cooling & Health Cleanup</h3>
+                    <p class="service-description">Hardware health monitoring and thermal optimization.</p>
+                    <ul class="service-features">
+                        <li>Disk Health Check (SMART Test)</li>
+                        <li>CPU Temperature Monitoring</li>
+                        <li>Thermal Performance Tuning</li>
+                        <li>Fan Speed & Noise Diagnosis</li>
+                        <li>Cleaning Dust (Physical Service)</li>
+                    </ul>
+                </div>
+
+                <!-- Internet & Network Speed -->
+                <div class="service-card">
+                    <div class="service-icon">🌐</div>
+                    <h3 class="service-title">Internet & Network Cleanup</h3>
+                    <p class="service-description">Optimize your network speed and performance.</p>
+                    <ul class="service-features">
+                        <li>Browser Reset & Speed Optimization</li>
+                        <li>DNS / Network Cache Flush</li>
+                        <li>Fix Slow Internet Due to System Issues</li>
+                        <li>Remove Background Network Hogs</li>
+                    </ul>
+                </div>
+
+                <!-- OS Refresh -->
+                <div class="service-card">
+                    <div class="service-icon">🧰</div>
+                    <h3 class="service-title">Lightweight OS Refresh</h3>
+                    <p class="service-description">System refresh without full reinstall.</p>
+                    <ul class="service-features">
+                        <li>Optimize Windows Services</li>
+                        <li>Basic System Repair & Cleanup</li>
+                        <li>Fix System Lag After Updates</li>
+                        <li>Windows Components Repair</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mobile Services Section -->
+    <section class="services mobile-services" id="mobile-services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">📱 Mobile Solutions</span>
+                <h2 class="section-title">Mobile <span class="gradient-text">Services</span></h2>
+                <p class="section-subtitle">Advanced mobile device solutions for iOS and Android</p>
+            </div>
+            <div class="services-grid">
+                <!-- System Issues Fix -->
+                <div class="service-card">
+                    <div class="service-icon">🔧</div>
+                    <h3 class="service-title">System Issues Fix</h3>
+                    <p class="service-description">Fix all major mobile system problems.</p>
+                    <ul class="service-features">
+                        <li>Bootloop Fix <span class="badge android">Android</span></li>
+                        <li>Stuck on Logo Fix <span class="badge android">Android</span></li>
+                        <li>Black Screen Issue Fix <span class="badge android">Android</span></li>
+                        <li>Touchscreen Not Responding Fix <span class="badge android">Android</span></li>
+                        <li>System Crash Troubleshooting <span class="badge android">Android</span></li>
+                    </ul>
+                </div>
+
+                <!-- FORMAT & Restore -->
+                <div class="service-card featured">
+                    <div class="featured-badge">Premium</div>
+                    <div class="service-icon">📲</div>
+                    <h3 class="service-title">FORMAT & System Restore</h3>
+                    <p class="service-description">Complete device format and system restoration.</p>
+                    <ul class="service-features">
+                        <li>Full Device FORMAT <span class="badge both">iOS & Android</span></li>
+                        <li>App Crashing Fix</li>
+                        <li>Root & Jailbreak Services <span class="badge both">iOS & Android</span></li>
+                        <li>Firmware Update & Reinstallation <span class="badge android">Android</span></li>
+                        <li>OS Corrupted Fix <span class="badge both">iOS & Android</span></li>
+                    </ul>
+                </div>
+
+                <!-- Performance Issues -->
+                <div class="service-card">
+                    <div class="service-icon">⚡</div>
+                    <h3 class="service-title">Performance Optimization</h3>
+                    <p class="service-description">Solve all performance and battery issues.</p>
+                    <ul class="service-features">
+                        <li>Overheating Issue Fix <span class="badge android">Android</span></li>
+                        <li>Battery Draining Fast Fix <span class="badge both">iOS & Android</span></li>
+                        <li>Device Slow Performance Fix <span class="badge both">iOS & Android</span></li>
+                        <li>Storage Full Fix & iCloud <span class="badge both">iOS & Android</span></li>
+                        <li>Android and iOS System Optimization</li>
+                    </ul>
+                </div>
+
+                <!-- Connectivity Issues -->
+                <div class="service-card">
+                    <div class="service-icon">📶</div>
+                    <h3 class="service-title">Connectivity Fix</h3>
+                    <p class="service-description">Fix all connection and network issues.</p>
+                    <ul class="service-features">
+                        <li>No SIM Card Detected Fix</li>
+                        <li>WiFi/Bluetooth Not Working Fix <span class="badge android">Android</span></li>
+                        <li>Network Configuration</li>
+                        <li>Cellular Data Issues</li>
+                    </ul>
+                </div>
+
+                <!-- Software / System Services -->
+                <div class="service-card">
+                    <div class="service-icon">🛠️</div>
+                    <h3 class="service-title">Software & System Services</h3>
+                    <p class="service-description">Complete software management and security.</p>
+                    <ul class="service-features">
+                        <li>App Installation & Configuration <span class="badge both">iOS & Android</span></li>
+                        <li>Application Plus <span class="badge both">iOS & Android</span></li>
+                        <li>Removing Malware / Spyware <span class="badge android">Android</span></li>
+                        <li>Removing Adware Pop-ups <span class="badge android">Android</span></li>
+                        <li>iCloud Issues Support (activation lock excluded) <span class="badge ios">iOS</span></li>
+                    </ul>
+                </div>
+
+                <!-- Root & Jailbreak -->
+                <div class="service-card">
+                    <div class="service-icon">🔓</div>
+                    <h3 class="service-title">Root & Jailbreak Services</h3>
+                    <p class="service-description">Expert root and jailbreak installation and removal.</p>
+                    <ul class="service-features">
+                        <li>Root Installation (Android)</li>
+                        <li>Jailbreak Installation (iOS)</li>
+                        <li>Custom ROM Support</li>
+                        <li>Safe Root/JB Removal</li>
+                        <li>Android and iOS app extensions</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mobile Data & Security Section -->
+    <section class="services mobile-data-services" id="mobile-data">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">📁 Data & Security</span>
+                <h2 class="section-title">Mobile Data <span class="gradient-text">& Security</span></h2>
+                <p class="section-subtitle">Data recovery and security services for your mobile device</p>
+            </div>
+            <div class="services-grid">
+                <!-- Data Recovery -->
+                <div class="service-card featured">
+                    <div class="featured-badge">Essential</div>
+                    <div class="service-icon">💾</div>
+                    <h3 class="service-title">Data Recovery Services</h3>
+                    <p class="service-description">Recover all your lost and deleted data.</p>
+                    <ul class="service-features">
+                        <li>Data Recovery (Photos, Videos, Files) <span class="badge both">iOS & Android</span></li>
+                        <li>Deleted Contact Recovery <span class="badge android">Android</span></li>
+                        <li>WhatsApp Data Recovery <span class="badge android">Android</span></li>
+                        <li>Android and iOS app extensions (iOS if Jailbroken)</li>
+                    </ul>
+                </div>
+
+                <!-- Data Transfer & Backup -->
+                <div class="service-card">
+                    <div class="service-icon">🔄</div>
+                    <h3 class="service-title">Data Transfer & Backup</h3>
+                    <p class="service-description">Safe data transfer and backup solutions.</p>
+                    <ul class="service-features">
+                        <li>Transfer Data to New Phone <span class="badge both">iOS & Android</span></li>
+                        <li>Backup & Restore (Android/iOS) <span class="badge both">iOS & Android</span></li>
+                        <li>Cloud Backup Setup</li>
+                        <li>Local Backup Management</li>
+                    </ul>
+                </div>
+
+                <!-- Security Services -->
+                <div class="service-card">
+                    <div class="service-icon">🔒</div>
+                    <h3 class="service-title">Security Services</h3>
+                    <p class="service-description">Complete device security and protection.</p>
+                    <ul class="service-features">
+                        <li>Password/PIN/Pattern Recovery <span class="badge android">Android Only</span></li>
+                        <li>Two-Factor Authentication Setup <span class="badge both">iOS & Android</span></li>
+                        <li>Security Hardening <span class="badge android">Android</span></li>
+                        <li>Anti-Spyware Scan & Removal <span class="badge android">Android</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <span class="section-tag">About Us</span>
+                    <h2 class="section-title">Why Choose <span class="gradient-text">CyberFamily</span>?</h2>
+                    <p class="about-text">We are passionate tech enthusiasts dedicated to providing top-tier PC and
+                        mobile services with years of experience.</p>
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <div class="feature-icon">✓</div>
+                            <div>
+                                <h4>Expert Technicians</h4>
+                                <p>Certified professionals</p>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <div class="feature-icon">✓</div>
+                            <div>
+                                <h4>Fast Turnaround</h4>
+                                <p>Same-day service</p>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <div class="feature-icon">✓</div>
+                            <div>
+                                <h4>Affordable Pricing</h4>
+                                <p>No hidden fees</p>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <div class="feature-icon">✓</div>
+                            <div>
+                                <h4>Satisfaction Guaranteed</h4>
+                                <p>Full warranty</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="about-card">
+                        <div class="about-stat"><span class="about-stat-number">5+</span><span
+                                class="about-stat-label">Years</span></div>
+                        <div class="about-stat"><span class="about-stat-number">2K+</span><span
+                                class="about-stat-label">Clients</span></div>
+                        <div class="about-stat"><span class="about-stat-number">24/7</span><span
+                                class="about-stat-label">Support</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <span class="section-tag">Get In Touch</span>
+                    <h2 class="section-title">Let's <span class="gradient-text">Connect</span></h2>
+                    <div class="contact-methods">
+                        <div class="contact-method"><span>📧</span><a
+                                href="mailto:contact@cyberfamily.com">contact@cyberfamily.com</a></div>
+                        <div class="contact-method"><span>📱</span><a href="tel:+1234567890">+1 (234) 567-890</a></div>
+                        <div class="contact-method"><span>📍</span><span>123 Tech Street, Digital City</span></div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group"><label for="name">Name</label><input type="text" id="name"
+                            placeholder="Your name" required></div>
+                    <div class="form-group"><label for="email">Email</label><input type="email" id="email"
+                            placeholder="your@email.com" required></div>
+                    <div class="form-group"><label for="service">Service</label>
+                        <select id="service" required>
+                            <option value="">Select service</option>
+                            <optgroup label="PC Services">
+                                <option value="hardware-diagnostics">Hardware Diagnostics</option>
+                                <option value="software-installation">Software Installation</option>
+                                <option value="network-troubleshooting">Network Troubleshooting</option>
+                                <option value="data-recovery">Data Recovery</option>
+                                <option value="bsod-fix">BSOD & System Errors Fix</option>
+                                <option value="registry-fix">Registry Fix & Cleanup</option>
+                            </optgroup>
+                            <optgroup label="PC Cleaning Services">
+                                <option value="system-cleanup">System Cleanup</option>
+                                <option value="performance-optimization">Performance Optimization</option>
+                                <option value="software-cleanup">Software Cleanup</option>
+                                <option value="security-cleaning">Security Cleaning</option>
+                                <option value="deep-maintenance">Deep Maintenance</option>
+                                <option value="cooling-health">Cooling & Health Cleanup</option>
+                            </optgroup>
+                            <optgroup label="Mobile Services">
+                                <option value="system-issues">System Issues Fix</option>
+                                <option value="format-restore">FORMAT & System Restore</option>
+                                <option value="performance-mobile">Performance Optimization</option>
+                                <option value="connectivity-fix">Connectivity Fix</option>
+                                <option value="root-jailbreak">Root & Jailbreak Services</option>
+                            </optgroup>
+                            <optgroup label="Mobile Data & Security">
+                                <option value="data-recovery-mobile">Data Recovery</option>
+                                <option value="data-transfer">Data Transfer & Backup</option>
+                                <option value="security-services">Security Services</option>
+                            </optgroup>
+                        </select>
+                    </div>
+                    <div class="form-group"><label for="message">Message</label><textarea id="message"
+                            placeholder="Your message..." rows="4" required></textarea></div>
+                    <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand"><span class="logo-icon">⚡</span><span>CyberFamily</span>
+                    <p>Your trusted tech partner</p>
+                </div>
+                <div class="footer-links"><a href="#home">Home</a><a href="#services">PC Services</a><a
+                        href="#pc-cleaning">PC Cleaning</a><a href="#mobile-services">Mobile Services</a><a
+                        href="#about">About</a><a href="#contact">Contact</a></div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 CyberFamily. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
