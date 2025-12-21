@@ -14,7 +14,7 @@ document.addEventListener('DOMContentLoaded', () => {
 // Navbar scroll effect
 function initNavbar() {
     const navbar = document.getElementById('navbar');
-    
+
     window.addEventListener('scroll', () => {
         if (window.scrollY > 50) {
             navbar.classList.add('scrolled');
@@ -49,7 +49,7 @@ function initNavbar() {
 function initMobileMenu() {
     const mobileBtn = document.getElementById('mobileMenuBtn');
     const navbar = document.getElementById('navbar');
-    
+
     if (mobileBtn) {
         mobileBtn.addEventListener('click', () => {
             mobileBtn.classList.toggle('active');
@@ -60,9 +60,12 @@ function initMobileMenu() {
                 mobileMenu.className = 'mobile-nav';
                 mobileMenu.innerHTML = `
                     <a href="#home">Home</a>
-                    <a href="#services">Services</a>
+                    <a href="#services">PC Services</a>
+                    <a href="#pc-cleaning">PC Cleaning</a>
+                    <a href="#mobile-services">Mobile</a>
                     <a href="#about">About</a>
                     <a href="#contact">Contact</a>
+                    <a href="https://cyberfamily.salla.sa" target="_blank" class="mobile-store-link">🛒 Store</a>
                 `;
                 mobileMenu.style.cssText = `
                     position: fixed;
@@ -80,33 +83,64 @@ function initMobileMenu() {
                     z-index: 999;
                 `;
                 document.body.appendChild(mobileMenu);
-                
+
                 // Style links
                 mobileMenu.querySelectorAll('a').forEach(link => {
-                    link.style.cssText = `
-                        color: #a0a0b0;
-                        text-decoration: none;
-                        font-size: 1.1rem;
-                        padding: 10px 20px;
-                        border-left: 2px solid transparent;
-                        transition: all 0.3s ease;
-                    `;
-                    link.addEventListener('mouseenter', () => {
-                        link.style.color = '#00f5ff';
-                        link.style.borderLeftColor = '#00f5ff';
-                    });
-                    link.addEventListener('mouseleave', () => {
-                        link.style.color = '#a0a0b0';
-                        link.style.borderLeftColor = 'transparent';
-                    });
+                    const isStoreLink = link.classList.contains('mobile-store-link');
+
+                    if (isStoreLink) {
+                        link.style.cssText = `
+                            background: linear-gradient(135deg, #00f5ff, #7c3aed);
+                            -webkit-background-clip: text;
+                            -webkit-text-fill-color: transparent;
+                            background-clip: text;
+                            text-decoration: none;
+                            font-size: 1.1rem;
+                            font-weight: 700;
+                            padding: 12px 20px;
+                            border: 1px solid rgba(0, 245, 255, 0.4);
+                            border-radius: 8px;
+                            margin-top: 10px;
+                            display: inline-block;
+                            transition: all 0.3s ease;
+                        `;
+                        link.addEventListener('mouseenter', () => {
+                            link.style.borderColor = '#00f5ff';
+                            link.style.boxShadow = '0 0 20px rgba(0, 245, 255, 0.3)';
+                        });
+                        link.addEventListener('mouseleave', () => {
+                            link.style.borderColor = 'rgba(0, 245, 255, 0.4)';
+                            link.style.boxShadow = 'none';
+                        });
+                    } else {
+                        link.style.cssText = `
+                            color: #a0a0b0;
+                            text-decoration: none;
+                            font-size: 1.1rem;
+                            padding: 10px 20px;
+                            border-left: 2px solid transparent;
+                            transition: all 0.3s ease;
+                        `;
+                        link.addEventListener('mouseenter', () => {
+                            link.style.color = '#00f5ff';
+                            link.style.borderLeftColor = '#00f5ff';
+                        });
+                        link.addEventListener('mouseleave', () => {
+                            link.style.color = '#a0a0b0';
+                            link.style.borderLeftColor = 'transparent';
+                        });
+                    }
+
                     link.addEventListener('click', () => {
-                        mobileMenu.style.transform = 'translateY(-100%)';
-                        mobileMenu.style.opacity = '0';
-                        mobileBtn.classList.remove('active');
+                        if (!isStoreLink) {
+                            mobileMenu.style.transform = 'translateY(-100%)';
+                            mobileMenu.style.opacity = '0';
+                            mobileBtn.classList.remove('active');
+                        }
                     });
                 });
             }
-            
+
             // Toggle menu
             if (mobileBtn.classList.contains('active')) {
                 mobileMenu.style.transform = 'translateY(0)';
@@ -153,7 +187,7 @@ function initCounterAnimation() {
 // Smooth scroll for anchor links
 function initSmoothScroll() {
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-        anchor.addEventListener('click', function(e) {
+        anchor.addEventListener('click', function (e) {
             e.preventDefault();
             const target = document.querySelector(this.getAttribute('href'));
             if (target) {
@@ -238,21 +272,21 @@ function initFormHandler() {
 
     form.addEventListener('submit', (e) => {
         e.preventDefault();
-        
+
         // Get form data
         const formData = new FormData(form);
         const data = Object.fromEntries(formData.entries());
-        
+
         // Show success message
         const btn = form.querySelector('button[type="submit"]');
         const originalText = btn.innerHTML;
-        
+
         btn.innerHTML = '<span>✓ Message Sent!</span>';
         btn.style.background = 'linear-gradient(135deg, #10b981, #059669)';
-        
+
         // Reset form
         form.reset();
-        
+
         // Reset button after 3 seconds
         setTimeout(() => {
             btn.innerHTML = originalText;
@@ -266,7 +300,7 @@ function initFormHandler() {
 // Scroll animations
 function initScrollAnimations() {
     const animatedElements = document.querySelectorAll('.service-card, .about-feature, .contact-method');
-    
+
     const observer = new IntersectionObserver((entries) => {
         entries.forEach(entry => {
             if (entry.isIntersecting) {
@@ -288,7 +322,7 @@ function initScrollAnimations() {
 function typeWriter(element, text, speed = 100) {
     let i = 0;
     element.innerHTML = '';
-    
+
     function type() {
         if (i < text.length) {
             element.innerHTML += text.charAt(i);
@@ -296,14 +330,14 @@ function typeWriter(element, text, speed = 100) {
             setTimeout(type, speed);
         }
     }
-    
+
     type();
 }
 
 // Cursor glow effect (follows mouse)
 document.addEventListener('mousemove', (e) => {
     let glow = document.querySelector('.cursor-glow');
-    
+
     if (!glow) {
         glow = document.createElement('div');
         glow.className = 'cursor-glow';
@@ -320,7 +354,7 @@ document.addEventListener('mousemove', (e) => {
         `;
         document.body.appendChild(glow);
     }
-    
+
     glow.style.left = e.clientX + 'px';
     glow.style.top = e.clientY + 'px';
 });
